@@ -1,0 +1,2 @@
+C:\Users\mikas\RiderProjects\ConsoleApp1\Discord-livePC-RPC\bin\Release\net10.0\win-x64\publish\Discord-livePC-RPC.pdb
+C:\Users\mikas\RiderProjects\ConsoleApp1\Discord-livePC-RPC\bin\Release\net10.0\win-x64\publish\Discord-livePC-RPC.exe
